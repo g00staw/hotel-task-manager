@@ -1,0 +1,47 @@
+# ─── Java / Maven ───────────────────────────────────────────────
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+target/
+
+# ─── Logs ───────────────────────────────────────────────────────
+*.log
+hs_err_pid*
+
+# ─── Node / npm ─────────────────────────────────────────────────
+node_modules/
+dist/
+dist-electron/
+release/
+tabler/
+
+# ─── Rust / Cargo ───────────────────────────────────────────────
+installer/target/
+
+# ─── IDE / Editor ───────────────────────────────────────────────
+.vscode/
+.idea/
+*.iml
+*.suo
+*.user
+
+# ─── OS ─────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ─── Runtime / uploads ──────────────────────────────────────────
+backend/uploads/avatars/*
+!backend/uploads/avatars/.gitkeep
+
+# ─── Archives ───────────────────────────────────────────────────
+*.zip
+*.tar.gz
+*.rar
+
+# ─── PDF (generated docs) ───────────────────────────────────────
+*.pdf
+
+# ─── Electron build config secrets ──────────────────────────────
+electron-builder.env
